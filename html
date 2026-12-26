@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Learn English from Kannada, one simple step every day.">
+  <title>Sasta English — Learn English from Kannada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Sasta English home">
+        <span class="brand-icon">ಸ</span>
+        <span><b>Sasta English</b><small>ಕನ್ನಡದಿಂದ ಇಂಗ್ಲಿಷ್</small></span>
+      </a>
+      <div class="side-label">LEARN</div>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#home" data-nav="home"><span>⌂</span> Home</a>
+        <a class="nav-link" href="#lessons" data-nav="lessons"><span>▤</span> Daily lessons</a>
+        <a class="nav-link" href="#speaking" data-nav="speaking"><span>◉</span> Speaking practice</a>
+        <a class="nav-link" href="#grammar" data-nav="grammar"><span>✎</span> Easy grammar</a>
+        <a class="nav-link" href="#quiz" data-nav="quiz"><span>✦</span> Quick quiz</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><div class="streak-flame">🔥</div><div><b id="sideStreak">0 day streak</b><small>Keep your learning alive!</small></div></div>
+        <div class="side-foot">Made for Kannada speakers <span>♥</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="top-greeting"><span class="muted">ನಮಸ್ಕಾರ! Welcome back,</span><b id="userGreeting">Learner 👋</b></div>
+        <div class="top-actions"><div class="streak-chip">🔥 <b id="topStreak">0</b> <span>day streak</span></div><button class="avatar" id="profileBtn" title="Change your name">L</button></div>
+      </header>
+
+      <section class="page-section" id="home">
+        <div class="hero">
+          <div class="hero-text">
+            <div class="eyebrow"><span class="spark">✦</span> YOUR ENGLISH JOURNEY STARTS HERE</div>
+            <h1>ಇಂಗ್ಲಿಷ್ ಕಲಿಯೋಣ.<br><em>Let's learn English.</em></h1>
+            <p>ಇಂಗ್ಲಿಷ್ ಕಷ್ಟವಲ್ಲ. ಪ್ರತಿದಿನ ಸ್ವಲ್ಪ ಅಭ್ಯಾಸ ಮಾಡಿದರೆ ಸಾಕು.</p>
+            <p class="hero-sub">English isn't difficult. A little practice every day is enough.</p>
+            <a class="btn btn-lime" href="#lessons">Start today's lesson <span>→</span></a>
+            <div class="hero-points"><span>✓ Kannada explanations</span><span>✓ Beginner friendly</span><span>✓ 10 min/day</span></div>
+          </div>
+          <div class="hero-visual">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="lesson-float"><div class="float-top"><span>✦ TODAY'S PHRASE</span><span class="live-dot"></span></div><div class="kn-large">ನಾನು ಕಲಿಯಬಲ್ಲೆ.</div><div class="en-large">I can learn.</div><button class="audio-pill" data-speak="I can learn.">▶ Listen to pronunciation</button><div class="float-foot">ಒಂದು ವಾಕ್ಯದಿಂದ ಶುರುಮಾಡಿ</div></div>
+            <div class="bubble bubble-a">ನಮಸ್ಕಾರ 👋</div><div class="bubble bubble-b">Hello!</div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon green">▤</span><div><b id="wordsStat">0</b><small>Words learned</small></div><span class="stat-note">📚</span></article>
+          <article class="stat-card"><span class="stat-icon yellow">✦</span><div><b id="quizStat">0%</b><small>Quiz accuracy</small></div><span class="stat-note">🎯</span></article>
+          <article class="stat-card"><span class="stat-icon pink">◷</span><div><b id="minutesStat">0</b><small>Practice minutes</small></div><span class="stat-note">⏱</span></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel today-panel">
+            <div class="panel-head"><div><div class="eyebrow">YOUR NEXT STEP</div><h2>Today's learning path</h2></div><span class="level-pill">BEGINNER · DAY <span id="dayLabel">1</span></span></div>
+            <div class="path-list">
+              <a href="#lessons" class="path-item"><span class="path-icon">Aa</span><span class="path-copy"><b>5 useful English words</b><small>Learn words with Kannada meanings</small></span><span class="path-arrow">→</span></a>
+              <a href="#lessons" class="path-item"><span class="path-icon">ಕ</span><span class="path-copy"><b>5 daily-use sentences</b><small>Speak English in real situations</small></span><span class="path-arrow">→</span></a>
+              <a href="#speaking" class="path-item"><span class="path-icon">🎙</span><span class="path-copy"><b>Speak for one minute</b><small>Try saying a sentence aloud</small></span><span class="path-arrow">→</span></a>
+              <a href="#quiz" class="path-item"><span class="path-icon">✦</span><span class="path-copy"><b>Take a 5-question quiz</b><small>Check what you remember</small></span><span class="path-arrow">→</span></a>
+            </div>
+          </section>
+          <section class="panel tip-panel">
+            <div class="tip-art">💡</div><div class="eyebrow">SMALL TIP, BIG PROGRESS</div><h2>Think in simple English.</h2><p>ನಿಮ್ಮ ಸುತ್ತಲಿನ ವಸ್ತುಗಳನ್ನು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಹೇಳಲು ಪ್ರಯತ್ನಿಸಿ.</p><p class="tip-translation">Try naming the things around you in English. For example: door, phone, water, book.</p><button class="text-btn" id="tipSpeak">Hear this tip ↗</button>
+          </section>
+        </div>
+      </section>
+
+      <section class="page-section" id="lessons">
+        <div class="section-title"><div><div class="eyebrow">STEP 01 · VOCABULARY + SPEAKING</div><h2>Daily lessons <em>ದಿನನಿತ್ಯದ ಪಾಠ</em></h2><p>Learn a few words, then use them in a sentence.</p></div><div class="day-switch"><button id="prevDay" aria-label="Previous lesson">←</button><b id="lessonDay">Day 1 / 7</b><button id="nextDay" aria-label="Next lesson">→</button></div></div>
+        <div class="lesson-columns">
+          <article class="panel"><div class="panel-head"><div><span class="section-icon">Aa</span><div><h3>Today's 5 words</h3><small>ಇಂದಿನ ಐದು ಪದಗಳು</small></div></div><span class="tiny-label">VOCABULARY</span></div><div id="wordList" class="word-list"></div></article>
+          <article class="panel"><div class="panel-head"><div><span class="section-icon">ಕ</span><div><h3>Useful sentences</h3><small>ಉಪಯುಕ್ತ ವಾಕ್ಯಗಳು</small></div></div><span class="tiny-label">SPEAKING</span></div><div id="sentenceList" class="sentence-list"></div></article>
+        </div>
+        <div class="lesson-complete-row"><div><b>Finished today's lesson?</b><small>Mark it complete to update your learning progress.</small></div><button class="btn btn-dark" id="completeLesson">Mark lesson complete ✓</button></div>
+      </section>
+
+      <section class="page-section" id="speaking">
+        <div class="section-title"><div><div class="eyebrow">STEP 02 · SPEAK WITH CONFIDENCE</div><h2>Speaking practice <em>ಮಾತನಾಡಿ ಕಲಿಯಿರಿ</em></h2><p>Listen to a sentence, say it aloud and compare your words.</p></div></div>
+        <div class="speaking-grid">
+          <article class="panel speaking-card"><div class="mic-orb">🎙</div><span class="tiny-label">SAY THIS SENTENCE</span><h3 id="speakPrompt">My name is ______.</h3><p id="speakKannada" class="kn-text">ನನ್ನ ಹೆಸರು ______.</p><button class="btn btn-outline" id="listenPrompt">▶ Listen first</button><button class="btn btn-lime" id="recordBtn">● Start speaking</button><p id="speechStatus" class="speech-status" aria-live="polite">Allow microphone access when your browser asks.</p><div id="transcript" class="transcript">Your spoken words will appear here.</div><div id="speechFeedback" class="feedback"></div></article>
+          <article class="panel conversation-card"><div class="eyebrow">PRACTISE A REAL CONVERSATION</div><h3>Meeting someone for the first time</h3><div class="chat-line other"><span class="chat-avatar">A</span><div><small>Person A</small><p>Hello! What is your name?</p><small class="kn-text">ನಮಸ್ಕಾರ! ನಿಮ್ಮ ಹೆಸರೇನು?</small><button data-speak="Hello! What is your name?" class="mini-audio">▶</button></div></div><div class="chat-line you"><div><small>You</small><p>My name is ______.</p><small class="kn-text">ನನ್ನ ಹೆಸರು ______.</small><button data-speak="My name is" class="mini-audio">▶</button></div><span class="chat-avatar you-avatar">Y</span></div><div class="chat-line other"><span class="chat-avatar">A</span><div><small>Person A</small><p>Nice to meet you!</p><small class="kn-text">ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿ ಸಂತೋಷವಾಯಿತು!</small><button data-speak="Nice to meet you!" class="mini-audio">▶</button></div></div><div class="conversation-note">💬 Tip: Repeat each line three times. Speak slowly and clearly.</div></article>
+        </div>
+      </section>
+
+      <section class="page-section" id="grammar">
+        <div class="section-title"><div><div class="eyebrow">STEP 03 · SIMPLE GRAMMAR</div><h2>Grammar made easy <em>ಸುಲಭ ವ್ಯಾಕರಣ</em></h2><p>Understand the building blocks of English, one concept at a time.</p></div></div>
+        <div class="grammar-grid">
+          <article class="panel grammar-card"><span class="grammar-number">01</span><span class="tiny-label">BASIC SENTENCE</span><h3>Subject + Verb + Object</h3><p class="kn-text">ಯಾರು + ಏನು ಮಾಡುತ್ತಾರೆ + ಯಾವುದನ್ನು</p><div class="formula"><span> I </span><b>+</b><span> eat </span><b>+</b><span> rice </span></div><strong class="example">I eat rice.</strong><small>ನಾನು ಅನ್ನ ತಿನ್ನುತ್ತೇನೆ.</small><button class="mini-audio" data-speak="I eat rice.">▶ Listen</button></article>
+          <article class="panel grammar-card"><span class="grammar-number">02</span><span class="tiny-label">AM / IS / ARE</span><h3>Who are you talking about?</h3><p class="kn-text">ನಾನು, ಅವನು, ಅವರು — ಸರಿಯಾದ ಪದ ಬಳಸಿ.</p><div class="grammar-table"><div><b>I</b><span>am</span><small>I am happy.</small></div><div><b>He / She</b><span>is</span><small>She is kind.</small></div><div><b>You / We / They</b><span>are</span><small>You are smart.</small></div></div><button class="mini-audio" data-speak="I am happy. She is kind. You are smart.">▶ Listen</button></article>
+          <article class="panel grammar-card"><span class="grammar-number">03</span><span class="tiny-label">PRESENT TENSE</span><h3>Talk about daily habits</h3><p class="kn-text">ಪ್ರತಿದಿನ ನಡೆಯುವ ಕೆಲಸಗಳ ಬಗ್ಗೆ ಹೇಳಲು.</p><strong class="example">I go to work every day.</strong><small>ನಾನು ಪ್ರತಿದಿನ ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತೇನೆ.</small><strong class="example">She drinks water.</strong><small>ಅವಳು ನೀರು ಕುಡಿಯುತ್ತಾಳೆ.</small><button class="mini-audio" data-speak="I go to work every day. She drinks water.">▶ Listen</button></article>
+        </div>
+      </section>
+
+      <section class="page-section" id="quiz">
+        <div class="section-title"><div><div class="eyebrow">STEP 04 · CHECK YOUR LEARNING</div><h2>Quick quiz <em>ಚಿಕ್ಕ ಪರೀಕ್ಷೆ</em></h2><p>Five quick questions. Mistakes are part of learning!</p></div></div>
+        <article class="panel quiz-panel"><div class="quiz-top"><span class="tiny-label" id="questionCounter">QUESTION 1 OF 5</span><div class="quiz-track"><i id="quizProgress"></i></div></div><h3 id="quizQuestion">“ಧನ್ಯವಾದಗಳು” in English means…</h3><div id="quizAnswers" class="quiz-answers"></div><div class="quiz-bottom"><p id="quizFeedback">Choose the correct answer.</p><button class="btn btn-dark" id="quizNext" disabled>Next question →</button></div><div id="quizResult" class="quiz-result hidden"></div></article>
+      </section>
+
+      <footer class="footer"><div class="brand"><span class="brand-icon">ಸ</span><span><b>Sasta English</b><small>ಕನ್ನಡದಿಂದ ಇಂಗ್ಲಿಷ್</small></span></div><p>Made with ♥ for Kannada learners. Keep practising!</p><a href="#home">Back to top ↑</a></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
